@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diya Rathod | Software Developer & IT Professional</title>
+    <meta name="description" content="Portfolio of Diya Rathod - Python Developer, Excel Specialist, and IT Professional. Final Year B.Tech in IT with expertise in banking operations, data management, and web development.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+         :root {
+            --primary-color: #6c5ce7;
+            --secondary-color: #a29bfe;
+            --accent-color: #00cec9;
+            --dark-bg: #2d3436;
+            --light-bg: #f8f9fa;
+            --white: #ffffff;
+            --text-dark: #2d3436;
+            --text-gray: #636e72;
+            --gradient: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-bg);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Header Styles */
+        
+        header {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(108, 92, 231, 0.3);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            color: var(--accent-color);
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        nav ul li a {
+            display: block;
+            padding: 10px 20px;
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border-radius: 25px;
+        }
+        
+        nav ul li a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        /* Hero Section */
+        
+        .hero {
+            background: var(--gradient);
+            padding: 100px 20px;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: pulse 15s infinite;
+        }
+        
+        @keyframes pulse {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .hero h1 span {
+            color: var(--accent-color);
+        }
+        
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            opacity: 0.95;
+        }
+        
+        .hero .tagline {
+            font-size: 1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--accent-color);
+            transform: translateY(-5px);
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+        
+        .btn-primary {
+            background: var(--accent-color);
+            color: var(--text-dark);
+        }
+        
+        .btn-primary:hover {
+            background: #00b5b0;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 206, 201, 0.4);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+        
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-color);
+        }
+        /* Section Styles */
+        
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--gradient);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: var(--text-gray);
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 15px auto 0;
+        }
+        /* About Section */
+        
+        .about {
+            background: var(--white);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .about-image {
+            text-align: center;
+        }
+        
+        .profile-card {
+            background: var(--gradient);
+            padding: 40px;
+            border-radius: 20px;
+            color: var(--white);
+            box-shadow: 0 20px 50px rgba(108, 92, 231, 0.3);
+        }
+        
+        .profile-card i {
+            font-size: 4rem;
+            margin-bottom: 15px;
+        }
+        
+        .profile-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+        
+        .profile-card p {
+            opacity: 0.9;
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .about-text p {
+            color: var(--text-gray);
+            margin-bottom: 15px;
+        }
+        
+        .quick-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 25px;
+        }
+        
+        .quick-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            background: var(--light-bg);
+            border-radius: 10px;
+        }
+        
+        .quick-item i {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+        
+        .quick-item span {
+            font-weight: 500;
+        }
+        /* Skills Section */
+        
+        .skills {
+            background: var(--light-bg);
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .skill-category {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(108, 92, 231, 0.15);
+        }
+        
+        .skill-category h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .skill-category h3 i {
+            color: var(--accent-color);
+        }
+        
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill-tag {
+            padding: 8px 18px;
+            background: var(--gradient);
+            color: var(--white);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .skill-tag.secondary {
+            background: var(--light-bg);
+            color: var(--text-dark);
+        }
+        /* Qualifications Section */
+        
+        .qualifications {
+            background: var(--white);
+        }
+        
+        .qualifications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .qualification-card {
+            background: var(--light-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .qualification-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(108, 92, 231, 0.15);
+        }
+        
+        .qualification-card h3 {
+            color: var(--text-dark);
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+        
+        .qualification-card .institute {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .qualification-card .year {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+        
+        .qualification-card .percentage {
+            display: inline-block;
+            background: var(--gradient);
+            color: var(--white);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        /* Projects Section */
+        
+        .projects {
+            background: var(--light-bg);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .project-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(108, 92, 231, 0.2);
+        }
+        
+        .project-header {
+            background: var(--gradient);
+            padding: 25px;
+            color: var(--white);
+        }
+        
+        .project-header h3 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+        
+        .project-header i {
+            font-size: 2rem;
+            opacity: 0.8;
+        }
+        
+        .project-body {
+            padding: 25px;
+        }
+        
+        .project-body p {
+            color: var(--text-gray);
+            margin-bottom: 15px;
+        }
+        
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .tech-badge {
+            padding: 5px 12px;
+            background: var(--light-bg);
+            color: var(--text-dark);
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        /* Experience Section */
+        
+        .experience {
+            background: var(--white);
+        }
+        
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .experience-card {
+            background: var(--light-bg);
+            padding: 30px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .experience-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(108, 92, 231, 0.15);
+        }
+        
+        .experience-card h3 {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .experience-card .company {
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .experience-card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+        /* Contact Section */
+        
+        .contact {
+            background: var(--gradient);
+            color: var(--white);
+        }
+        
+        .contact .section-title h2 {
+            color: var(--white);
+        }
+        
+        .contact .section-title p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .contact .section-title h2::after {
+            background: var(--accent-color);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .contact-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .contact-card:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px);
+        }
+        
+        .contact-card i {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+        
+        .contact-card h3 {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .contact-card a {
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-card a:hover {
+            color: var(--accent-color);
+        }
+        /* Footer */
+        
+        footer {
+            background: var(--dark-bg);
+            color: var(--white);
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        footer p {
+            opacity: 0.8;
+        }
+        
+        footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        /* Responsive Styles */
+        
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .about-image {
+                order: -1;
+            }
+            .quick-info {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav ul {
+                justify-content: center;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 80px 15px;
+            }
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .quick-info {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* Scroll Animation */
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>Diya Rathod</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#qualifications">Qualifications</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span>Diya Rathod</span></h1>
+                <p class="subtitle">Python Developer | Excel Specialist | IT Professional</p>
+                <p class="tagline">Passionate about banking operations, data management, and building innovative solutions</p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/diya-rathod-a36bb2324" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/Diya7567" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:diyarathod30@gmail.com" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p>Let me introduce myself</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="profile-card">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Diya Rathod</h3>
+                        <p>IT Professional</p>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Technical & Analytical Professional</h3>
+                    <p>I am a final year B.Tech student in IT with a strong passion for both technical and analytical work. My expertise spans across Python development, banking operations, and data management. I have hands-on experience with various projects
+                        that have enhanced my problem-solving abilities.</p>
+                    <p>I bring excellent typing speed with good accuracy, attention to detail, and a quick learning ability. My background in banking operations and documentation, combined with technical skills, makes me a versatile professional who can
+                        adapt to various work environments.</p>
+                    <p>I am a team player and know how to leverage tools like ChatGPT to work more efficiently and accurately. I am always willing to learn new technologies and take on challenging projects.</p>
+
+                    <div class="quick-info">
+                        <div class="quick-item">
+                            <i class="fas fa-keyboard"></i>
+                            <span>Fast Typing</span>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-bullseye"></i>
+                            <span>Attention to Detail</span>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Quick Learner</span>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-users"></i>
+                            <span>Team Player</span>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-robot"></i>
+                            <span>IoT Enthusiast</span>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>ChatGPT User</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Skills</h2>
+                <p>What I bring to the table</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fab fa-python"></i> Technical Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">OOP (Basic)</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">IoT Projects</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-file-excel"></i> Excel Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Pivot Tables</span>
+                        <span class="skill-tag">VLOOKUP</span>
+                        <span class="skill-tag">Formulas</span>
+                        <span class="skill-tag">Data Analysis</span>
+                        <span class="skill-tag secondary">Basics</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-university"></i> Banking Operations</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Bank Approval Process</span>
+                        <span class="skill-tag">Report Generation</span>
+                        <span class="skill-tag">Documentation</span>
+                        <span class="skill-tag">Land Details</span>
+                        <span class="skill-tag">Data Managing</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-cogs"></i> Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Typing Speed</span>
+                        <span class="skill-tag">Good Accuracy</span>
+                        <span class="skill-tag">Attention to Detail</span>
+                        <span class="skill-tag">Quick Learner</span>
+                        <span class="skill-tag">Willing to Work</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications Section -->
+    <section class="qualifications" id="qualifications">
+        <div class="container">
+            <div class="section-title">
+                <h2>Qualifications</h2>
+                <p>My educational journey</p>
+            </div>
+            <div class="qualifications-grid">
+                <div class="qualification-card">
+                    <h3>B.Tech in IT</h3>
+                    <p class="institute">Engineering College</p>
+                    <p class="year">Currently in Final Year</p>
+                    <span class="percentage">Pursuing</span>
+                </div>
+
+                <div class="qualification-card">
+                    <h3>Diploma in Engineering</h3>
+                    <p class="institute">Government Polytechnic Ambawadi</p>
+                    <p class="year">Completed</p>
+                    <span class="percentage">8.51 CGPA</span>
+                </div>
+
+                <div class="qualification-card">
+                    <h3>10th Standard</h3>
+                    <p class="institute">Bhavana Higher Secondary School</p>
+                    <p class="year">Completed</p>
+                    <span class="percentage">74%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Projects</h2>
+                <p>Some of my recent work</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-shopping-bag"></i> Ecommerce Website</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>A full-featured ecommerce website built with Python, showcasing product catalog, shopping cart, and user authentication.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Web Development</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-eye"></i> Object Detection with Optical Flow</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Advanced computer vision project implementing object detection using optical flow algorithms for motion analysis.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Computer Vision</span>
+                            <span class="tech-badge">Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-utensils"></i> Food Delivery Website</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>A responsive food delivery website with menu display, ordering system, and customer feedback features.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-briefcase"></i> Portfolio Website</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Personal portfolio website showcasing skills, projects, and professional information with modern design.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-industry"></i> Manufacturing Industry Website</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>A professional website for a manufacturing company featuring product catalog and contact information.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Web Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-microchip"></i> IoT Python Project</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Hands-on IoT project using Python and Arduino Uno from Infolabz training. Built sensor-based applications.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Arduino</span>
+                            <span class="tech-badge">IoT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-title">
+                <h2>Training & Experience</h2>
+                <p>Professional development</p>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <h3><i class="fas fa-laptop-code"></i> Infolabz Training</h3>
+                    <p class="company">Python & IoT Training</p>
+                    <p>Completed comprehensive training in Python programming and IoT projects using Arduino Uno. Gained hands-on experience in building Python-based IoT applications.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h3><i class="fas fa-university"></i> Banking Operations</h3>
+                    <p class="company">Bank Approval Process</p>
+                    <p>Experience in bank approval process reports, documentation, and land detail verification. Strong understanding of banking procedures and compliance.</p>
+                </div>
+
+                <div class="experience-card">
+                    <h3><i class="fas fa-chart-line"></i> Data Management</h3>
+                    <p class="company">Excel & Data Operations</p>
+                    <p>Proficient in managing data using Excel with skills in pivot tables, vlookup, and various formulas. Strong attention to detail ensures data accuracy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Let's connect and work together</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fab fa-linkedin-in"></i>
+                    <h3>LinkedIn</h3>
+                    <a href="https://www.linkedin.com/in/diya-rathod-a36bb2324" target="_blank">Connect with me</a>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/Diya7567" target="_blank">View my repos</a>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <a href="mailto:diyarathod30@gmail.com">Send me an email</a>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Ahmedabad, Gujarat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Diya Rathod. All Rights Reserved.</p>
+            <p>Built with <i class="fas fa-heart"></i> using HTML & CSS</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                document.querySelector(targetId).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Scroll animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>
